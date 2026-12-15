@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/giant_carp_8598), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-12-15 |
 | [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-12-15 |
 
 <!-- datadriven:index:end -->
