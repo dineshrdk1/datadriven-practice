@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/giant_carp_8598), committe
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-12-15 |
-| [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-12-15 |
+| [The Eastern Fleet](./practice/sql/the-eastern-fleet) | SQL | Easy | 2026-12-15 |
 
 <!-- datadriven:index:end -->
 
